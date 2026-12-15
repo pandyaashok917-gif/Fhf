@@ -1,0 +1,6 @@
+{
+  "name": "Shunya Chaukdi",
+  "description": "Classic Shunya Chaukdi (Tic-Tac-Toe) arcade game with smart AI, 2-player mode, virtual gold coin rewards, and unlockable board themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
